@@ -1,9 +1,9 @@
 import streamlit as st
 from PIL import Image
 from firebase_config import firebase_config
-from utils.authentication import sign_up, sign_in
-from utils.chatbot import get_answer
-from utils.image_classifier import predict_image, model_available
+from authentication import sign_up, sign_in
+from chatbot import get_answer
+from image_classifier import predict_image, model_available
 import pandas as pd
 
 st.set_page_config(page_title="MicrobeAI", page_icon="🦠", layout="wide")
