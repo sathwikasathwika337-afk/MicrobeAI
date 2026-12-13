@@ -11,7 +11,7 @@ CLASS_NAMES_PATH = MODEL_DIR / "class_names.txt"
 MODEL_URL = "https://github.com/sathwikasathwika337-afk/MicrobeAI/releases/download/v1.0/microbe_cnn.keras"
 CLASS_NAMES_URL = "https://github.com/sathwikasathwika337-afk/MicrobeAI/releases/download/v1.0/class_names.txt"
 
-IMG_SIZE = (180, 180)
+IMG_SIZE = (128, 128)
 
 
 def download_file(url, destination):
