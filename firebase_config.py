@@ -4,6 +4,6 @@
 firebase_config = {
     "apiKey":"AIzaSyD26jOe-AAmWNRh40TlmJI74Hy8xtsXAkQ" ,
     "authDomain": microbeai.firebaseapp.com",
-    "projectId":"m"icrobeai",
+    "projectId":"microbeai",
     
 }
